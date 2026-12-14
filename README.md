@@ -187,11 +187,10 @@ I'm a self-directed **full-stack developer and AI builder** shipping production-
     </td>
     <td width="50%" valign="top">
       <img src="./assets/musix-preview.webp" width="100%" alt="Musix AI mood-based music discovery preview">
-      <h3>🎧 Musix</h3>
-      <b>AI Mood-Based Music Discovery</b><br>
-      Find songs that match how you feel, without endless scrolling.<br><br>
-      <code>Mood selection</code> <code>Recommendation cards</code> <code>AI-assisted discovery</code> <code>Responsive</code><br><br>
-      <a href="https://musix2026.netlify.app"><img src="https://img.shields.io/badge/LIVE-DEMO-B58A1B?style=for-the-badge" alt="Musix live demo"></a>
+      <h3>🖥️ BuildMySystem</h3>
+      <b>BuildMySystem – AI-Powered Full-Stack System Builder</b><br>
+      BuildMySystem is a full-stack web application combining modern UI, secure authentication, database management, backend APIs, and AI-powered features. Built with React, TypeScript, Supabase, and Groq, it showcases practical full-stack development and system design skills.<br><br>
+      <a href="https://buildmysystem.vercel.app"><img src="https://img.shields.io/badge/LIVE-DEMO-B58A1B?style=for-the-badge" alt="BuildMySystem live demo"></a>
     </td>
   </tr>
 </table>
