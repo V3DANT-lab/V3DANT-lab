@@ -186,7 +186,7 @@ I'm a self-directed **full-stack developer and AI builder** shipping production-
       ✨ Real-time visual reactions, voice conversations, animated expressions, persistent memory, multilingual, with graceful offline fallbacks
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/musix-preview.webp" width="100%" alt="Musix AI mood-based music discovery preview">
+      <img src="./assets/BuildMySystem_browser_showcase.png" width="100%" alt="Musix AI mood-based music discovery preview">
       <h3>🖥️ BuildMySystem</h3>
       <b>BuildMySystem – AI-Powered Full-Stack System Builder</b><br>
       BuildMySystem is a full-stack web application combining modern UI, secure authentication, database management, backend APIs, and AI-powered features. Built with React, TypeScript, Supabase, and Groq, it showcases practical full-stack development and system design skills.<br><br>
