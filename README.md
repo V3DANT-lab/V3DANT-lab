@@ -55,6 +55,70 @@ vedant@devos ~ % ./profile.sh --live
   </picture>
 </p>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
+
+## 🦸 Superhero AR/CV Lab
+
+Fan-made, Marvel-inspired webcam AR experiments. Python + MediaPipe handles the tracking, OpenCV or Three.js/WebGL handles the rendering, and everything is tuned to run on low-end Linux hardware (**AMD E2 · 4 GB RAM · no GPU**).
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <video src="https://github.com/V3DANT-lab/V3DANT-lab/raw/main/assets/ironman.mp4" width="100%" controls muted loop playsinline>
+        <a href="./assets/ironman.mp4">▶ Watch the Holo-X preview</a>
+      </video>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="./assets/spiderman.gif" width="100%" alt="Spider-OS nanotech suit-up preview">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛰️ Holo-X</h3>
+      <b>Holographic Hand-Tracking HUD</b><br>
+      A real-time holographic HUD that turns your webcam into a futuristic interface. MediaPipe tracks 21 landmarks per hand (up to 2 hands) and classifies 8 gestures, while OpenCV draws glowing palm rings, a depth-shaded skeleton, a rotating icosahedron, a 3D gyroscope, a perspective floor grid and a plasma orb.<br><br>
+      <code>Python</code> <code>OpenCV</code> <code>MediaPipe Tasks</code> <code>NumPy</code><br><br>
+      ⚡ Pure CPU drawing, no GPU required
+    </td>
+    <td width="50%" valign="top">
+      <h3>🕷️ Spider-OS</h3>
+      <b>Real-Time Nanotech Suit-Up</b><br>
+      Raise both hands and a Spider-Man-inspired nanotech suit assembles around you in a 4-stage, ~10 second cinematic transformation. A Python backend runs MediaPipe (Pose, Face Mesh, Hands, Selfie Segmentation) and streams landmarks over WebSocket, while the browser redraws a landmark-aligned suit every frame with GPU nanotech particles, web shooting, gesture controls and a futuristic HUD.<br><br>
+      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>WebSocket</code> <code>Three.js · WebGL</code> <code>GLSL</code> <code>Web Audio API</code> <code>GSAP</code><br><br>
+      🔌 Runs fully offline, with a demo mode that needs no webcam
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="./assets/doom.gif" width="75%" alt="Doctor-Doom-AR armor assembly preview">
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="./assets/doc.gif" width="100%" alt="Mystic-Arts magic VFX preview">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ Doctor-Doom-AR</h3>
+      <b>Cinematic Armor-Assembly AR</b><br>
+      Your webcam feed becomes the stage for a 4-phase sequence: scanning, energy activation, armor assembly, final activation. Procedural metallic armor, a sculpted silver mask, an emerald hood and a wind-shader cloak assemble around your tracked body, while a green magic system (auras, magic circles, energy blasts, shields and a swirling portal) is driven by hand gestures under a JARVIS-style HUD.<br><br>
+      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>WebSocket</code> <code>Three.js</code> <code>GLSL Shaders</code><br><br>
+      🔒 Only tracking data goes over the network, never raw video<br>
+      🎚️ LOW / MEDIUM / HIGH quality presets for weak machines
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔮 Mystic-Arts</h3>
+      <b>Gesture-Controlled Magic VFX Engine</b><br>
+      Doctor Strange-inspired magic drawn with your hands. MediaPipe hand tracking feeds rule-based gesture detection (open palm, pinch charge, fist blast, pointing beam, shield, two-palm portal) that triggers fully procedural effects: six seeded multi-layer magic circle styles, particle pools, motion trails, energy blasts and a sling-ring portal.<br><br>
+      <code>Python</code> <code>MediaPipe Tasks</code> <code>OpenCV</code> <code>NumPy</code> <code>pytest</code><br><br>
+      ✅ 95 tests, no camera required · ~85 MB memory footprint
+    </td>
+  </tr>
+</table>
+
+<sub><i>Fan-made, non-commercial experiments. Marvel characters and names belong to their respective owners.</i></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
+
 <img
   src="./assets/github_graph_dashboard_1920x819_slow.gif"
   alt="V3DANT-lab GitHub analytics graph with 1W, 1M, 3M and 1Y ranges"
