@@ -64,9 +64,7 @@ Fan-made, Marvel-inspired webcam AR experiments. Python + MediaPipe handles the 
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <video src="https://github.com/V3DANT-lab/V3DANT-lab/raw/main/assets/ironman.mp4" width="100%" controls muted loop playsinline>
-        <a href="./assets/ironman.mp4">▶ Watch the Holo-X preview</a>
-      </video>
+      <img src="./assets/ironman.gif" width="100%" alt="Spider-OS nanotech suit-up preview">
     </td>
     <td width="50%" align="center" valign="middle">
       <img src="./assets/spiderman.gif" width="100%" alt="Spider-OS nanotech suit-up preview">
