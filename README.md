@@ -57,14 +57,16 @@ vedant@devos ~ % ./profile.sh --live
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
 
-## 🦸 Superhero AR/CV Lab (MCU BASED ⎊ .𖥔 ݁ .)
+## 🦸 Superhero AR/CV Lab
 
 Fan-made, Marvel-inspired webcam AR experiments. Python + MediaPipe handles the tracking, OpenCV or Three.js/WebGL handles the rendering, and everything is tuned to run on low-end Linux hardware (**AMD E2 · 4 GB RAM · no GPU**).
 
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="./assets/ironman.gif" width="100%">
+      <video src="https://github.com/V3DANT-lab/V3DANT-lab/raw/main/assets/ironman.mp4" width="100%" controls muted loop playsinline>
+        <a href="./assets/ironman.mp4">▶ Watch the Holo-X preview</a>
+      </video>
     </td>
     <td width="50%" align="center" valign="middle">
       <img src="./assets/spiderman.gif" width="100%" alt="Spider-OS nanotech suit-up preview">
@@ -114,6 +116,66 @@ Fan-made, Marvel-inspired webcam AR experiments. Python + MediaPipe handles the 
 </table>
 
 <sub><i>Fan-made, non-commercial experiments. Marvel characters and names belong to their respective owners.</i></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
+
+## 🌀 Anime AR Engines
+
+Your webcam becomes a power-up device. Hold a hand sign and the screen answers with jutsu, breathing styles, ki blasts and cursed techniques, all drawn **live and procedurally**: no pre-rendered video, no baked assets.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/naruto.gif" width="100%" alt="Naruto Shinobi AR Engine preview">
+      <h3>🍥 Naruto · Shinobi AR Engine</h3>
+      <b>Real-Time Jutsu Simulator</b><br>
+      Turns your webcam into a chakra channeling device. Hold a hand sign and a Rasengan, a rotating blue sphere of layered particle chaos, spins up above your palm. Snap into pistol-hand and Chidori tears jagged, branching lightning through the screen, while your own reflection splinters into translucent shadow clones that echo every move.<br><br>
+      🤞 Hand sign → <b>Rasengan</b> · 👉 Pistol hand → <b>Chidori</b><br>
+      🙏 Ram sign → <b>Shadow clones</b> · ✊ Fist → <b>Rasenshuriken</b><br><br>
+      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code><br><br>
+      🧪 Synthetic-hand demo mode, no camera needed
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/demonslayer.gif" width="100%" alt="Demon Slayer Breathing Style AR Engine preview">
+      <h3>🔥 Demon Slayer · Breathing Style AR Engine</h3>
+      <b>Four Breathing Styles, Switched by Gesture</b><br>
+      A breathing-style combat simulator built on MediaPipe hand classification and a custom procedural particle engine. Water Breathing unfurls flowing blue ribbons and a coiling water dragon, Flame Breathing ignites the frame with embers and a flame dragon, Thunder Breathing snaps yellow lightning across your silhouette, and Sun Breathing leaves a golden-red energy trail.<br><br>
+      🤟 Three fingers → <b>Water</b> · 🤏 Claw → <b>Flame</b><br>
+      🤘 Horns → <b>Thunder</b> · 🖐️ Full palm → <b>Sun</b><br><br>
+      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code><br><br>
+      📊 Live FPS readout · adjustable intensity and particle density<br>
+      🎥 One-key screenshot and session recording
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/kamehameha.gif" width="100%" alt="Kamehameha Energy Beam Engine preview">
+      <h3>💥 Dragon Ball · Kamehameha Beam Engine</h3>
+      <b>Anime Energy Beam, Built from Hand Tracking Alone</b><br>
+      A four-phase machine drives the whole show. Face your palms toward each other to grow a blue-white energy sphere that intensifies as your hands close in. Ramp the charge with denser particles, shockwave rings and a filling charge bar, release the gesture, and a massive multi-layer beam fires toward the viewer, followed by screen shake, motion blur, bloom and a release flash.<br><br>
+      ① <b>Charge</b> → ② <b>Ramp</b> → ③ <b>Fire</b> → ④ <b>Cinematic finish</b><br><br>
+      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code><br><br>
+      ⚙️ Adaptive quality scaling keeps it running on a 4 GB RAM machine
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/gojo.gif" width="100%" alt="Gojo Hollow Purple AR Engine preview">
+      <h3>🟣 Gojo · Hollow Purple AR Engine</h3>
+      <b>Cursed Technique Arsenal at 24–30+ FPS</b><br>
+      Pinch for Lapse Blue, a glowing sphere that warps the webcam background around it like gravitational lensing while particles get devoured by the core. Spread your palm for Reversal Red, a white-hot sphere with rising embers and shockwave rings. Bring both hands together and the two energies collide and fuse into a swirling purple sphere wreathed in lightning, then hold it to charge Domain Expansion.<br><br>
+      🤏 Pinch → <b>Lapse Blue</b> · 🖐️ Spread palm → <b>Reversal Red</b><br>
+      🙌 Both hands → <b>Hollow Purple</b> · ⏳ Hold → <b>Domain Expansion</b><br><br>
+      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code><br><br>
+      🔊 Audio effects · layered glow · screen capture
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <b>Shared DNA:</b> webcam hand tracking · procedural particles and geometry · modular camera / hands / particles / pipeline architecture<br>
+  <code>run.sh</code> one-command launch · synthetic demo mode · recording and screenshots · tuned for low-end Linux
+</p>
+
+<sub><i>Fan-made, non-commercial tributes. Characters, names and techniques belong to their respective creators.</i></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
 
