@@ -241,15 +241,25 @@ I'm a self-directed **full-stack developer and AI builder** shipping production-
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,c,cpp,java&perline=8&theme=dark&v=20261028" alt="JavaScript, TypeScript, Python, HTML, CSS, C, C++, and Java icons">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,c,cpp,java&perline=8&theme=dark&v=20261219" alt="JavaScript, TypeScript, Python, HTML, CSS, C, C++, and Java icons">
   <br>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,notion,docker,postman,sublime&perline=7&theme=dark&v=20261028" alt="React, Vite, Tailwind CSS, Notion, Docker, Postman, and Sublime Text icons">
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs&perline=4&theme=dark&v=20261219" alt="React, Vite, Tailwind CSS, and Three.js icons">
   <br>
-  <img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres&perline=3&theme=dark&v=20261028" alt="Node.js, Supabase, and PostgreSQL icons">
+  <img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres&perline=3&theme=dark&v=20261219" alt="Node.js, Supabase, and PostgreSQL icons">
   <br>
-  <img src="https://skillicons.dev/icons?i=netlify,git,github,vscode,vercel,gitlab,discord&perline=7&theme=dark&v=20261028" alt="Netlify, Git, GitHub, VS Code, Vercel, GitLab, and Discord icons">
+  <img src="https://skillicons.dev/icons?i=opencv,numpy,linux&perline=3&theme=dark&v=20261219" alt="OpenCV, NumPy, and Linux icons">
+  <br>
+  <img src="https://skillicons.dev/icons?i=netlify,git,github,vscode,vercel,gitlab,discord,notion,docker,postman,sublime&perline=11&theme=dark&v=20261219" alt="Netlify, Git, GitHub, VS Code, Vercel, GitLab, Discord, Notion, Docker, Postman, and Sublime Text icons">
+  <br><br>
+  <img src="https://img.shields.io/badge/MediaPipe-23282B?style=for-the-badge&logoColor=22D3B0" alt="MediaPipe">
+  <img src="https://img.shields.io/badge/WebGL-23282B?style=for-the-badge&logo=webgl&logoColor=22D3B0" alt="WebGL">
+  <img src="https://img.shields.io/badge/GLSL-23282B?style=for-the-badge&logoColor=4ADE9A" alt="GLSL shaders">
+  <img src="https://img.shields.io/badge/GSAP-23282B?style=for-the-badge&logo=greensock&logoColor=4ADE9A" alt="GSAP">
+  <img src="https://img.shields.io/badge/WebSocket-23282B?style=for-the-badge&logoColor=E2B33A" alt="WebSocket">
+  <img src="https://img.shields.io/badge/Web_Audio_API-23282B?style=for-the-badge&logoColor=E2B33A" alt="Web Audio API">
+  <img src="https://img.shields.io/badge/Pygame-23282B?style=for-the-badge&logoColor=22D3B0" alt="Pygame">
+  <img src="https://img.shields.io/badge/pytest-23282B?style=for-the-badge&logo=pytest&logoColor=4ADE9A" alt="pytest">
 </p>
-
 ## 🏗️ Architecture Overview
 
 <p align="center">
