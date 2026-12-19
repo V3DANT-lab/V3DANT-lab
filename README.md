@@ -57,7 +57,7 @@ vedant@devos ~ % ./profile.sh --live
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
 
-## 🦸 Superhero AR/CV Lab
+## 🦸 Superhero AR/CV Lab (MCU-BASED ⴵ🕷⚡︎𓄋➶)
 
 Fan-made, Marvel-inspired webcam AR experiments. Python + MediaPipe handles the tracking, OpenCV or Three.js/WebGL handles the rendering, and everything is tuned to run on low-end Linux hardware (**AMD E2 · 4 GB RAM · no GPU**).
 
