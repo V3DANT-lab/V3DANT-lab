@@ -308,14 +308,15 @@ I'm a self-directed **full-stack developer and AI builder** shipping production-
       <a href="https://snapface2026.netlify.app"><img src="https://img.shields.io/badge/LIVE-DEMO-B58A1B?style=for-the-badge" alt="SnapFaceX live demo"></a>
     </td>
   </tr>
-  <tr>
+  <tr>    
     <td width="50%" valign="top">
-      <img src="./assets/aria.webp" width="100%" alt="Aria AI virtual partner preview">
-      <h3>💜 Aria</h3>
-      <b>AI Virtual Partner (V1)</b><br>
-      AI brought to life through particles, voice, and intelligence, with a procedurally generated 3D portrait of about 28,000 magenta particles.<br><br>
-      <code>MediaPipe</code> <code>Google Gemini</code> <code>Speech Recognition</code> <code>TTS + Lip-sync</code><br><br>
-      ✨ Real-time visual reactions, voice conversations, animated expressions, persistent memory, multilingual, with graceful offline fallbacks
+      <a href="./assets/hackforge-ai.jpg"><img src="./assets/hackforge-ai.jpg" width="100%" alt="HackForge AI, the hackathon idea forge: architecture, features and tech stack overview"></a>
+      <h3>⚡ HackForge AI</h3>
+      <b>The Hackathon Idea Forge · Generate, Evaluate, Plan</b><br>
+      An offline-first, AI-powered desktop app that helps students and developers generate hackathon problem statements, evaluate project ideas and create structured solution blueprints. It combines Python and CustomTkinter with a local SQLite database and optional Groq AI, so it keeps working without an internet connection.<br><br>
+      <code>Python 3</code> <code>CustomTkinter</code> <code>Groq SDK</code> <code>SQLite</code> <code>python-dotenv</code> <code>threading</code><br><br>
+      🔌 Offline-first, every feature runs locally and Groq is optional<br>
+      <a href="https://github.com/V3DANT-lab/HackForgeAI"><img src="https://img.shields.io/badge/SOURCE-GITHUB-B58A1B?style=for-the-badge" alt="HackForge AI repository"></a>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/BuildMySystem_browser_showcase.png" width="100%" alt="Musix AI mood-based music discovery preview">
