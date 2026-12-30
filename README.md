@@ -57,6 +57,47 @@ vedant@devos ~ % ./profile.sh --live
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D0E,45:238636,100:3FB950&height=170&section=header&text=AI%20%C2%B7%20ML%20%C2%B7%20MCP%20%C2%B7%20RAG&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=The%20next%20chapter%20of%20the%20lab&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="AI, ML, MCP and RAG projects">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=1000&color=3FB950&center=true&vCenter=true&width=640&height=40&lines=Intelligent+systems+in+the+making...;Models+%E2%86%92+Tools+%E2%86%92+Retrieval+%E2%86%92+Agents;New+projects+coming+soon+%F0%9F%9A%80" alt="New AI projects coming soon">
+
+<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-3FB950?style=for-the-badge&labelColor=0B0D0E" alt="Status: in development">
+<img src="https://img.shields.io/badge/FOCUS-APPLIED_AI-238636?style=for-the-badge&labelColor=0B0D0E" alt="Focus: applied AI">
+
+</div>
+
+> [!IMPORTANT]
+> **This is my main focus next.** Projects in AI/ML, Model Context Protocol (MCP) and Retrieval-Augmented Generation (RAG) will be published here as they are ready.
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🧠 AI / ML</h3>
+      <b>Models that learn and decide</b><br><br>
+      Applied machine learning and LLM-powered applications.<br><br>
+      <img src="https://img.shields.io/badge/COMING_SOON-E2B33A?style=for-the-badge" alt="Coming soon">
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🔌 MCP</h3>
+      <b>AI connected to real tools</b><br><br>
+      Servers that let assistants use data, APIs and actions securely.<br><br>
+      <img src="https://img.shields.io/badge/COMING_SOON-E2B33A?style=for-the-badge" alt="Coming soon">
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>📚 RAG</h3>
+      <b>Answers grounded in sources</b><br><br>
+      Retrieval pipelines that answer from real documents.<br><br>
+      <img src="https://img.shields.io/badge/COMING_SOON-E2B33A?style=for-the-badge" alt="Coming soon">
+    </td>
+  </tr>
+</table>
+
+<p align="center"><i>⭐ Watch this space. The first releases are on the way.</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
+
 ## 🦸 Superhero AR/CV Lab (MCU-BASED ⴵ🕷⚡︎𓄋➶)
 
 Fan-made, Marvel-inspired webcam AR experiments. Python + MediaPipe handles the tracking, OpenCV or Three.js/WebGL handles the rendering, and everything is tuned to run on low-end Linux hardware (**AMD E2 · 4 GB RAM · no GPU**).
@@ -64,7 +105,7 @@ Fan-made, Marvel-inspired webcam AR experiments. Python + MediaPipe handles the 
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="./assets/ironman.gif" width="100%" alt="Spider-OS nanotech suit-up preview">
+      <img src="./assets/ironman.gif" width="100%" alt="Holo-X holographic HUD preview">
     </td>
     <td width="50%" align="center" valign="middle">
       <img src="./assets/spiderman.gif" width="100%" alt="Spider-OS nanotech suit-up preview">
@@ -117,66 +158,6 @@ Fan-made, Marvel-inspired webcam AR experiments. Python + MediaPipe handles the 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
 
-## 🌀 Anime AR Engines
-
-Your webcam becomes a power-up device. Hold a hand sign and the screen answers with jutsu, breathing styles, ki blasts and cursed techniques, all drawn **live and procedurally**: no pre-rendered video, no baked assets.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/naruto.gif" width="100%" alt="Naruto Shinobi AR Engine preview">
-      <h3>🍥 Naruto · Shinobi AR Engine</h3>
-      <b>Real-Time Jutsu Simulator</b><br>
-      Turns your webcam into a chakra channeling device. Hold a hand sign and a Rasengan, a rotating blue sphere of layered particle chaos, spins up above your palm. Snap into pistol-hand and Chidori tears jagged, branching lightning through the screen, while your own reflection splinters into translucent shadow clones that echo every move.<br><br>
-      🤞 Hand sign → <b>Rasengan</b> · 👉 Pistol hand → <b>Chidori</b><br>
-      🙏 Ram sign → <b>Shadow clones</b> · ✊ Fist → <b>Rasenshuriken</b><br><br>
-      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code><br><br>
-      🧪 Synthetic-hand demo mode, no camera needed
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/demonslayer.gif" width="100%" alt="Demon Slayer Breathing Style AR Engine preview">
-      <h3>🔥 Demon Slayer · Breathing Style AR Engine</h3>
-      <b>Four Breathing Styles, Switched by Gesture</b><br>
-      A breathing-style combat simulator built on MediaPipe hand classification and a custom procedural particle engine. Water Breathing unfurls flowing blue ribbons and a coiling water dragon, Flame Breathing ignites the frame with embers and a flame dragon, Thunder Breathing snaps yellow lightning across your silhouette, and Sun Breathing leaves a golden-red energy trail.<br><br>
-      🤟 Three fingers → <b>Water</b> · 🤏 Claw → <b>Flame</b><br>
-      🤘 Horns → <b>Thunder</b> · 🖐️ Full palm → <b>Sun</b><br><br>
-      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code><br><br>
-      📊 Live FPS readout · adjustable intensity and particle density<br>
-      🎥 One-key screenshot and session recording
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/kamehameha.gif" width="100%" alt="Kamehameha Energy Beam Engine preview">
-      <h3>💥 Dragon Ball · Kamehameha Beam Engine</h3>
-      <b>Anime Energy Beam, Built from Hand Tracking Alone</b><br>
-      A four-phase machine drives the whole show. Face your palms toward each other to grow a blue-white energy sphere that intensifies as your hands close in. Ramp the charge with denser particles, shockwave rings and a filling charge bar, release the gesture, and a massive multi-layer beam fires toward the viewer, followed by screen shake, motion blur, bloom and a release flash.<br><br>
-      ① <b>Charge</b> → ② <b>Ramp</b> → ③ <b>Fire</b> → ④ <b>Cinematic finish</b><br><br>
-      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code><br><br>
-      ⚙️ Adaptive quality scaling keeps it running on a 4 GB RAM machine
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/gojo.gif" width="100%" alt="Gojo Hollow Purple AR Engine preview">
-      <h3>🟣 Gojo · Hollow Purple AR Engine</h3>
-      <b>Cursed Technique Arsenal at 24–30+ FPS</b><br>
-      Pinch for Lapse Blue, a glowing sphere that warps the webcam background around it like gravitational lensing while particles get devoured by the core. Spread your palm for Reversal Red, a white-hot sphere with rising embers and shockwave rings. Bring both hands together and the two energies collide and fuse into a swirling purple sphere wreathed in lightning, then hold it to charge Domain Expansion.<br><br>
-      🤏 Pinch → <b>Lapse Blue</b> · 🖐️ Spread palm → <b>Reversal Red</b><br>
-      🙌 Both hands → <b>Hollow Purple</b> · ⏳ Hold → <b>Domain Expansion</b><br><br>
-      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code><br><br>
-      🔊 Audio effects · layered glow · screen capture
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <b>Shared DNA:</b> webcam hand tracking · procedural particles and geometry · modular camera / hands / particles / pipeline architecture<br>
-  <code>run.sh</code> one-command launch · synthetic demo mode · recording and screenshots · tuned for low-end Linux
-</p>
-
-<sub><i>Fan-made, non-commercial tributes. Characters, names and techniques belong to their respective creators.</i></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0E,50:3D7F7A,100:0B0D0E&height=2" width="100%" alt="">
-
 <img
   src="./assets/github_graph_dashboard_1920x819_slow.gif"
   alt="V3DANT-lab GitHub analytics graph with 1W, 1M, 3M and 1Y ranges"
@@ -220,6 +201,7 @@ Your webcam becomes a power-up device. Hold a hand sign and the screen answers w
 </table>
 
 </details>
+
 ## 👨‍💻 About Me
 
 I'm a self-directed **full-stack developer and AI builder** shipping production-grade web applications. My focus is secure, AI-integrated systems, from the first commit to the live deploy.
@@ -260,6 +242,7 @@ I'm a self-directed **full-stack developer and AI builder** shipping production-
   <img src="https://img.shields.io/badge/Pygame-23282B?style=for-the-badge&logoColor=22D3B0" alt="Pygame">
   <img src="https://img.shields.io/badge/pytest-23282B?style=for-the-badge&logo=pytest&logoColor=4ADE9A" alt="pytest">
 </p>
+
 ## 🏗️ Architecture Overview
 
 <p align="center">
@@ -308,7 +291,7 @@ I'm a self-directed **full-stack developer and AI builder** shipping production-
       <a href="https://snapface2026.netlify.app"><img src="https://img.shields.io/badge/LIVE-DEMO-B58A1B?style=for-the-badge" alt="SnapFaceX live demo"></a>
     </td>
   </tr>
-  <tr>    
+  <tr>
     <td width="50%" valign="top">
       <a href="./assets/hackforge-ai.jpg"><img src="./assets/hackforge-ai.jpg" width="100%" alt="HackForge AI, the hackathon idea forge: architecture, features and tech stack overview"></a>
       <h3>⚡ HackForge AI</h3>
@@ -319,7 +302,7 @@ I'm a self-directed **full-stack developer and AI builder** shipping production-
       <a href="https://github.com/V3DANT-lab/HackForgeAI"><img src="https://img.shields.io/badge/SOURCE-GITHUB-B58A1B?style=for-the-badge" alt="HackForge AI repository"></a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/BuildMySystem_browser_showcase.png" width="100%" alt="Musix AI mood-based music discovery preview">
+      <img src="./assets/BuildMySystem_browser_showcase.png" width="100%" alt="BuildMySystem AI-powered system builder preview">
       <h3>🖥️ BuildMySystem</h3>
       <b>BuildMySystem – AI-Powered Full-Stack System Builder</b><br>
       BuildMySystem is a full-stack web application combining modern UI, secure authentication, database management, backend APIs, and AI-powered features. Built with React, TypeScript, Supabase, and Groq, it showcases practical full-stack development and system design skills.<br><br>
@@ -348,14 +331,4 @@ Have an idea, a collaboration, or an AI project that needs shipping? I'd love to
 <p align="center">
   <a href="https://github.com/V3DANT-lab"><img src="https://img.shields.io/badge/GitHub-23282B?style=for-the-badge&logo=github&logoColor=B8C2C6" alt="GitHub"></a>
   <a href="https://instagram.com/v.edant_20"><img src="https://img.shields.io/badge/Instagram-23282B?style=for-the-badge&logo=instagram&logoColor=22D3B0" alt="Instagram"></a>
-  <a href="https://portfolio123v.netlify.app"><img src="https://img.shields.io/badge/Portfolio-23282B?style=for-the-badge&logo=vercel&logoColor=4ADE9A" alt="Portfolio"></a>
-  <a href="mailto:wazevedant5@gmail.com"><img src="https://img.shields.io/badge/Email-23282B?style=for-the-badge&logo=gmail&logoColor=E2B33A" alt="Email"></a>
-</p>
-
-<div align="center">
-
-*Build in silence, let the shipped product speak.*
-
-<img src="https://capsule-render.vercel.app/api?section=footer&type=slice&color=0:3D7F7A,45:1E5B45,100:0B0D0E&height=120" width="100%" alt="">
-
-</div>
+  <a href="https://portfolio1
